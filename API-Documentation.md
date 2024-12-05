@@ -10,24 +10,18 @@
 
 ## Chores
 
-* Any user may view the chores for the household
-  
+* A logged in user may view, post, edit, mark as complete, or delete a chore
+
   * `GET /api/chores`
-
-* A logged in user may post, edit, mark as complete, or delete a chore
-
   * `POST /api/chores`
   * `PATCH /api/chores/:id`
   * `DELETE /api/chores/:id`
 
 ## Expenses
 
-* Any user may view the expenses for the household
+* A logged in user may view, post, edit, mark as paid, or delete an expense
 
   * `GET /api/expenses`
-
-* A logged in user may post, edit, mark as paid, or delete an expense
-
   * `POST /api/expenses`
   * `PATCH /api/expenses/:id`
   * `DELETE /api/expenses/:id`
