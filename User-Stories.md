@@ -35,7 +35,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying all chores for the household.
+    * I can log out of my account and be redirected to the login/signup page.
       * So that I can easily log out to keep my information secure.
 
 ## Chores
@@ -50,7 +50,7 @@
 
 ### Viewing Chores
 
-* As a logged in _or_ logged out user, I want to be able to view chores for the household.
+* As a logged in user, I want to be able to view chores for the household.
   * When I'm on the `/chores` page:
     * I can view the chores for the household.
       * So that I can see what has been completed and what still needs to be completed.
@@ -86,7 +86,7 @@
 
 ### Viewing Expenses
 
-* As a logged in _or_ logged out user, I want to be able to view expenses for the household.
+* As a logged in user, I want to be able to view expenses for the household.
   * When I'm on the `/expenses` page:
     * I can view the expenses for the household.
       * So that I can see what has been paid and what still needs to be collected.
