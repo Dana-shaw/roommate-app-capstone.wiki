@@ -5,7 +5,7 @@
 * A logged in user may view their assigned chores and due expenses on a dashboard
   
   * `GET /api/user/chores`
-        `{
+        ```js{
            id: 1,
            name: "",
            dueDate: "",
