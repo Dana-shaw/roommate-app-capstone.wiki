@@ -71,7 +71,7 @@
 
   * `DELETE /api/chores/:id`
 ```js
-        { message: successfully deleted }
+        { message: "successfully deleted" }
 ```
 
 
@@ -133,5 +133,5 @@
 
   * `DELETE /api/expenses/:id`
 ```js
-        { message: successfully deleted }
+        { message: "successfully deleted" }
 ```
